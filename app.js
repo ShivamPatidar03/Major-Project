@@ -35,7 +35,6 @@ async function main() {
     await mongoose.connect(dburl);
 };
 
-
 app.set("view engine", "ejs");
 app.set("views", path.join(__dirname,"views"));
 app.use(express.urlencoded({extended :true}));
@@ -69,10 +68,10 @@ const sessionOption = {
     }
 }
 
-// app.get("/",(req, res)=>{
-//     res.send("Hi, I am root");
-// });
- 
+app.get("/", (req, res) => {
+    res.redirect("/listings");
+  });
+  
 app.use(session(sessionOption));
 app.use(flash());
 
@@ -91,12 +90,9 @@ app.use((req, res, next)=>{
     next();
 });
 
-
 app.use("/listings", listingRouter);
 app.use("/listings/:id/reviews", reviewsRouter);
 app.use("/", userRouter);
-
-
 
 // 404 route handler
 app.use((req, res, next) => {

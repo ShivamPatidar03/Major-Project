@@ -121,3 +121,113 @@ body{
     border-radius: 1rem;
     margin-top: 1rem;
 }
+
+/* NAVBAR MOBILE FIX */
+@media (max-width: 992px) {
+
+    .navbar-collapse {
+      background: white;
+      padding: 1rem;
+      margin-top: 0.5rem;
+      border-radius: 1rem;
+    }
+  
+    .navbar-nav {
+      width: 100%;
+      align-items: flex-start;
+    }
+  
+    .nav-search {
+      width: 100%;
+      order: 1;
+      margin-bottom: 1rem;
+    }
+  
+    .search-form {
+      flex-direction: column;
+      width: 100%;
+      gap: 0.5rem;
+    }
+  
+    .search-inp {
+      width: 100%;
+    }
+  
+    .search-btn {
+      width: 100%;
+    }
+  
+    .navbar-nav a {
+      padding: 0.6rem 0;
+    }
+  }
+  
+/* AIRBNB FLOATING SEARCH BAR */
+
+.nav-search-pill {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 0.8rem;
+    z-index: 1050;
+  }
+  
+  .search-pill-form {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 999px;
+    padding: 0.4rem 0.6rem 0.4rem 1rem;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    border: 1px solid #ddd;
+  }
+  
+  .search-pill-input {
+    border: none;
+    outline: none;
+    width: 260px;
+    font-size: 0.95rem;
+  }
+  
+  .search-pill-btn {
+    background-color: #fe424d;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .search-pill-btn:hover {
+    background-color: #e63946;
+  }
+  
+
+  @media (max-width: 992px) {
+
+    .nav-search-pill {
+      position: static;
+      transform: none;
+      width: 100%;
+      margin: 0.8rem 0;
+    }
+  
+    .search-pill-form {
+      width: 100%;
+      border-radius: 1rem;
+    }
+  
+    .search-pill-input {
+      width: 100%;
+    }
+  }
+
+  .navbar {
+    position: relative;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+  
